@@ -2,11 +2,11 @@
 tags: []
 aliases: []
 cssclasses:
-    ● small-title
+  - small-title
 icon: 📝
 color: "#70a0b5"
 created: 2026-12-05T19:52:05+07:00
-updated: 2026-12-17T22:19:04+07:00
+updated: 2026-12-17T22:32:26+07:00
 share: true
 title: Мой программный сетап
 url: "[flowing-abyss](https://flowing-abyss.com/my-software-setup)"
@@ -15,6 +15,8 @@ enableToc: false
 category:
     ● "[[development]]"
 ---
+
+![[my software setup 20261217223225248.png]]
 
 Хотел бы перечислить программы, которыми я сейчас (2026-12-17) пользуюсь, и кратко прокомментировать свой выбор.
 

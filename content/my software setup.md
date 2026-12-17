@@ -13,7 +13,7 @@ url: "[flowing-abyss](https://flowing-abyss.com/my-software-setup)"
 comments: false
 enableToc: false
 category:
-    ● "[[development]]"
+  - "[[development]]"
 ---
 
 ![[my software setup 20261217223225248.png]]

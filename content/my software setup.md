@@ -1,5 +1,7 @@
 ---
-tags: []
+tags:
+  - 
+  - note/primary
 aliases: []
 cssclasses:
   - small-title
